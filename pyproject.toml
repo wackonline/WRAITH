@@ -1,0 +1,30 @@
+[project]
+name = "wraith"
+version = "0.1.0"
+description = "Local, single-owner cybersecurity and OPSEC foundation. The dashboard listens on 127.0.0.1 only."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "wraith" }]
+dependencies = ["cryptography==50.0.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2"]
+app = ["pywebview==6.2.1"]
+
+[project.scripts]
+wraith = "wraith.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["wraith*"]
+
+[tool.setuptools.package-data]
+wraith = ["db/migrations/*.sql", "dashboard/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

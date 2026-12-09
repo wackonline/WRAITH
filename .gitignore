@@ -1,0 +1,37 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+# Build artifacts and archives
+build/
+dist/
+*.zip
+*.tar
+*.tar.enc
+*.sha256
+# WRAITH data directory and runtime files (config, database, logs, vault, keys, reports)
+.wraith/
+data/
+config.local.json
+*.db
+*.db-*
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.log
+*.log.*
+secrets/
+vault.bin
+integrity-manifest.json
+integrity.key
+selfcheck-report.txt
+selfcheck-report.html
+monitor.pid
+monitor.stop
+holding/
+*.lnk
